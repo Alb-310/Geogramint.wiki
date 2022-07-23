@@ -28,7 +28,7 @@ Nowadays Telegram is used by many [cybercriminals](https://www.ft.com/content/cc
 ## How Does Geogramint Accomplish Its Goal?
 
 Geogramint does this by:
-* Takes coordinates from the OpenStreet Map interface.
+* Takes coordinates from the OpenStreetMap interface.
 * Makes an API call using [Telethon](https://github.com/LonamiWebs/Telethon) with the coordinates to get all nearby users and groups that have Proximity feature enabled.
 * Download all users and groups profile pictures, if available.
 * Displays the results and provides them in json format.
