@@ -23,7 +23,7 @@ Geogramint displays the approximate location of nearby users and groups accordin
 
 Geogramint can be used for open source intelligence (OSINT) investigations applied in conflict zones, dangerous areas, remote locations or sensitive facilities. According to Telegram, they have over 700 million monthly active users. Users and groups that enable Nearby can be detected by the tool. 
 
-Nowadays Telegram is used by many [cybercriminals](https://www.ft.com/content/cc3e3854-5f76-4422-a970-9010c3bc732b), [terrorists](https://futureuae.com/m/Mainpage/Item/3656/encryption-threats-how-telegram-turned-into-a-terrorist-platform), mercenaries and soldiers from different countries.
+Nowadays Telegram is used by many [cybercriminals](https://web.archive.org/web/20220612220146/https://www.ft.com/content/cc3e3854-5f76-4422-a970-9010c3bc732b), [terrorists](https://futureuae.com/m/Mainpage/Item/3656/encryption-threats-how-telegram-turned-into-a-terrorist-platform), mercenaries and soldiers from different countries.
 
 ## How Does Geogramint Accomplish Its Goal?
 
