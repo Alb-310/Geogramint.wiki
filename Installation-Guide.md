@@ -57,7 +57,7 @@ Open a terminal (Git Bash, CMD, Windows PowerShell,...) in the repository and ma
 <img src="https://user-images.githubusercontent.com/52386954/180662862-3b73a00d-13e6-4dbf-a592-51834bc896fe.png">
 </p>
 
-If you don't have python is not installed on your computer or your version is too old or too new, download [python 3.8 or 3.9](https://www.python.org/downloads/release/python-3913/)
+If python is not installed on your computer or your version is too old or too new, download [python 3.8 or 3.9](https://www.python.org/downloads/release/python-3913/)
 
 Now download all dependencies with `pip install -r requirements.txt` or `pip3 install -r requirements.txt` (depending on your installation)
 
@@ -82,7 +82,7 @@ Make sure you have the right version of python (3.8 or 3.9).
 <img src="https://user-images.githubusercontent.com/52386954/180662862-3b73a00d-13e6-4dbf-a592-51834bc896fe.png">
 </p>
 
-If you don't have python is not installed on your computer or your version is too old or too new, download [python 3.8 or 3.9](https://www.python.org/downloads/release/python-3913/)
+If python is not installed on your computer or your version is too old or too new, download [python 3.8 or 3.9](https://www.python.org/downloads/release/python-3913/)
 
 Now download all dependencies with `pip install -r requirements.txt` or `pip3 install -r requirements.txt` (depending on your installation)
 
