@@ -52,7 +52,7 @@ Or, download the github repository as a ZIP file and unzip it
 <img src="https://user-images.githubusercontent.com/52386954/180662768-90ccb6c4-69b1-490c-9367-19fa30dce417.png">
 </p>
 
-Open a terminal (Git Bash, CMD, Windows PowerShell,...) in the repository and make sure you have the correct version of python (3.8 or 3.9)
+Open a terminal (Git Bash, CMD, Windows PowerShell,...) in the repository and make sure you have the right version of python (3.8 or 3.9)
 <p align="center"> 
 <img src="https://user-images.githubusercontent.com/52386954/180662862-3b73a00d-13e6-4dbf-a592-51834bc896fe.png">
 </p>
@@ -63,8 +63,6 @@ Now download all dependencies with `pip install -r requirements.txt` or `pip3 in
 
 You can now start using Geogramint with `python geogramint.py` or `python3 geogramint.py` (depending on your installation)
 
-
-
 <a name="LinuxMac" />
 
 ## On Linux and Mac OS
@@ -72,3 +70,20 @@ You can now start using Geogramint with `python geogramint.py` or `python3 geogr
 <a name='GithubLM'/>
 
 ### With Github
+
+Open a terminal and use this command `git clone git@github.com:Alb-310/Geogramint.git`
+Or, download the github repository as a ZIP file and unzip it
+<p align="center"> 
+<img src="https://user-images.githubusercontent.com/52386954/180662768-90ccb6c4-69b1-490c-9367-19fa30dce417.png">
+</p>
+
+Make sure you have the right version of python (3.8 or 3.9).
+<p align="center"> 
+<img src="https://user-images.githubusercontent.com/52386954/180662862-3b73a00d-13e6-4dbf-a592-51834bc896fe.png">
+</p>
+
+If you don't have python is not installed on your computer or your version is too old or too new, download [python 3.8 or 3.9](https://www.python.org/downloads/release/python-3913/)
+
+Now download all dependencies with `pip install -r requirements.txt` or `pip3 install -r requirements.txt` (depending on your installation)
+
+You can now start using Geogramint with `python geogramint.py` or `python3 geogramint.py` (depending on your installation)
