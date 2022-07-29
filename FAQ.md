@@ -1,4 +1,4 @@
-# FAQ:
+
 ### Why with [Tejado's Telegram Nearby Map](https://github.com/tejado/telegram-nearby-map) it was possible to triangulate the position of users and with Geogramint not?
 
 + Since [Tejado's Telegram Nearby Map](https://github.com/tejado/telegram-nearby-map), Telegram made changes to its API. In the Nearby feature, you can only see results of `500m`, `1km`, `2km`, etc. which are approximate locations while before you would get precise location like `13m`, `310m`, etc.
