@@ -71,7 +71,16 @@ We will start by using the search feature with the coordinates of Nicosia in Cyp
 <img src="https://user-images.githubusercontent.com/52386954/181852293-62395796-9dc9-4e75-a97b-45cd00fcdd66.png" width=600>
 </p>
 
-It's time to run a scan. Here are the results:
+It's time to run a scan. 
+
+Once the `Start Search` button is clicked, a pop up window will appear and ask for a code and a password (optional).
+<p align="center"> 
+<img src="https://user-images.githubusercontent.com/52386954/181856326-b4594166-5458-42c3-b35f-cfe4e9d3d3dd.png">
+</p>
+Enter the code you received from Telegram (either by sms, Telegram message or phone call) in the pop up.
+If you have activated the two-step verification, write your password. 
+
+Here are the results of the scan:
 ![results](https://user-images.githubusercontent.com/52386954/181853193-eb923702-66be-4a24-95b9-c363be1a9fbb.jpg)
 
 <a name="result" />
