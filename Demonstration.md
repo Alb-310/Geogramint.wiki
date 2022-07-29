@@ -1,5 +1,5 @@
 ## Contents
-1. <a href="#setup">Setup Geogramint</a>
+1. <a href="#setup">Configure Geogramint</a>
     1. <a href="#api">Telegram's API</a>
     1. <a href="#account">Account's settings</a>
 1. <a href="#interface">Explanation of the interface</a>
@@ -10,7 +10,7 @@
 
 <a name="setup" />
 
-## Setup Geogramint
+## Configure Geogramint
 
 Once Geogramint is installed, you will need to configure a few things before you can start using it. You will need a Telegram account. If you don't have one, create one first and then come back to us.
 <p align="center"> 
