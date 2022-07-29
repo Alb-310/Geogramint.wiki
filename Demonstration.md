@@ -1,7 +1,7 @@
 ## Contents
 1. <a href="#setup">Configure Geogramint</a>
     1. <a href="#api">Telegram's API</a>
-    1. <a href="#account">Account's settings</a>
+    1. <a href="#account">Account settings</a>
 1. <a href="#interface">Explanation of the interface</a>
 1. <a href="#scan">Begin a scan</a>
 1. <a href="#result">Explanation of the results</a>
@@ -40,7 +40,7 @@ Back to Geogramint, now go to `Settings` and fill in all the required informatio
 
 <a name="account" />
 
-### Account's settings
+### Account settings
 
 In order to use Geogramint, you will need to put a profile picture on your Telegram account and change some privacy settings. With [Tejado's Telegram Nearby Map](https://github.com/tejado/telegram-nearby-map), we didn't have to make all of these changes, but Telegram has since made changes to its API. Perhaps they realized that some people who were practicing osint were using its Nearby feature for purposes other than its primary function.
 
