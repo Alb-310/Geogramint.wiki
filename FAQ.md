@@ -9,4 +9,4 @@
 
 ***
 
-###### If you have any questions, please feel free to use the Github Issues with the label question.
+###### If you have any questions, please feel free to use the Github Issues with the label `question`.
