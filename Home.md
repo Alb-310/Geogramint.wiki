@@ -35,3 +35,8 @@ Geogramint does this by:
 
 Geogramint does not use any kind of hacking or magic to get all this informations. 
 
+## Articles where Geogramint is mentioned :
+
+🇫🇷 https://projetfox.com/2022/08/geogramint-outil-osint-geolocalisation-telegram/
+🇬🇧 https://projetfox.com/en/2022/08/geogramint-an-osint-geolocalization-tool-for-telegram/
+
