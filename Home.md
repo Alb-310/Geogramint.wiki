@@ -43,3 +43,7 @@ Geogramint does not use any kind of hacking or magic to get all this information
 
 🇬🇧 https://sector035.nl/articles/2022-34
 
+🇬🇧 https://espysys.com/blog/geogramint/
+
+🇪🇸​ https://derechodelared.com/geogramint-osint-telegram/
+
