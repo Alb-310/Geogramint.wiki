@@ -47,3 +47,5 @@ Geogramint does not use any kind of hacking or magic to get all this information
 
 🇪🇸​ https://derechodelared.com/geogramint-osint-telegram/
 
+🇯🇵 https://blog.b-son.net/2022/09/week-in-osint-2022-34.html
+
