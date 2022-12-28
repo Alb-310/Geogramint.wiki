@@ -7,6 +7,10 @@
 
 + Telegram's API sometimes detects location changes, especially if this is done in a short period of time or if many API calls are made. It will return the same results as last scan. When this happens, it is recommended to wait 10-15 minutes and try again.
 
+### I'm having the "Kivy Fatal Error" OpenGL version (2.0) NOT found!
+
++ go to the environment variables and settings on your OS and set `KIVY_GL_BACKEND` to `angle_sdl2` ( cf [#8](https://github.com/Alb-310/Geogramint/issues/8) )
+
 ***
 
 ###### If you have any questions, please feel free to use the Github Issues with the label `question`.
