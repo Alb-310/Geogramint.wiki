@@ -38,7 +38,7 @@ Log in using the phone number linked to your account, then go to `API developmen
 Back to Geogramint, now go to `Settings` and fill in all the required information.
 
 <p align="center"> 
-<img src="https://user-images.githubusercontent.com/52386954/181846204-64e5cffb-a09b-421e-a440-e8a166a2be2e.png" width=800> <img src="https://user-images.githubusercontent.com/52386954/212498045-ab6ea67c-ea62-4adb-ac7b-ac8a40504822.png" width=500> <img src="https://user-images.githubusercontent.com/52386954/212498137-94df9e3c-9be6-4b85-9dfe-115f6f2bffe8.png" width=500>
+<img src="https://user-images.githubusercontent.com/52386954/181846204-64e5cffb-a09b-421e-a440-e8a166a2be2e.png" width=800> <img src="https://user-images.githubusercontent.com/52386954/212498045-ab6ea67c-ea62-4adb-ac7b-ac8a40504822.png" width=450> <img src="https://user-images.githubusercontent.com/52386954/212498137-94df9e3c-9be6-4b85-9dfe-115f6f2bffe8.png" width=450>
 </p>
 
 Set the `Extended Report` option to your preference : if enabled, all detected entities will be displayed on the PDF reports, otherwise only detected entities up to 2000m radius.
