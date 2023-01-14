@@ -7,6 +7,7 @@
 1. <a href="#result">Explanation of the results</a>
     1. <a href="#interfaceR">On the interface</a>
     1. <a href="#file">In the files</a>
+1. <a href="#report">PDF Reports</a>
 
 <a name="setup" />
 
@@ -28,6 +29,8 @@ To use Geogramint, you will need to obtain the API hash and API id linked to you
 </p>
 
 Log in using the phone number linked to your account, then go to `API development tools`. Once you configured your "App", you will have access to the `api_id` and `api_hash`.
+![image](https://user-images.githubusercontent.com/52386954/212498045-ab6ea67c-ea62-4adb-ac7b-ac8a40504822.png)
+
 <p align="center"> 
 <img src="https://user-images.githubusercontent.com/52386954/181845373-0a817ac0-8f45-40d6-9852-c7b793b169f3.png" width=500> <img src="https://user-images.githubusercontent.com/52386954/181845853-f514ed67-964e-4bca-8001-3831a737d8c4.png" width=500>
 </p>
@@ -35,8 +38,10 @@ Log in using the phone number linked to your account, then go to `API developmen
 Back to Geogramint, now go to `Settings` and fill in all the required information.
 
 <p align="center"> 
-<img src="https://user-images.githubusercontent.com/52386954/181846204-64e5cffb-a09b-421e-a440-e8a166a2be2e.png" width=800> <img src="https://user-images.githubusercontent.com/52386954/181846317-b5b0ce35-70f3-40da-8cef-eb9c61d37d90.png" width=500> <img src="https://user-images.githubusercontent.com/52386954/181846458-18fdaf1c-7585-494d-a79c-a248bcfac6ec.png" width=500>
+<img src="https://user-images.githubusercontent.com/52386954/181846204-64e5cffb-a09b-421e-a440-e8a166a2be2e.png" width=800> <img src="https://user-images.githubusercontent.com/52386954/212498045-ab6ea67c-ea62-4adb-ac7b-ac8a40504822.png" width=500> <img src="https://user-images.githubusercontent.com/52386954/212498137-94df9e3c-9be6-4b85-9dfe-115f6f2bffe8.png" width=500>
 </p>
+
+Set the `Extended Report` option to your preference : if enabled, all detected entities will be displayed on the PDF reports, otherwise only detected entities up to 2000m radius.
 
 <a name="account" />
 
@@ -113,11 +118,26 @@ The users and groups in green were located within a radius of `500m` around the 
 
 Geogramint provides more details from a scan in `Geogramint/cache_telegram/`.
 
-+ All detected users are available in `Geogramint/cache_telegram/users.json`, each user has his `id`, `First name`, `Last name`, `Phone number` and `distance` if available. For searches in countries with non-Latin alphabets, it is recommended to check the `json` output to get the correct spelling of the names.
-+ All detected groups are available in `Geogramint/cache_telegram/groups.json`, each group has his `id`, `name` and `distance` if available. For searches in countries with non-Latin alphabets, it is recommended to check the `json` output to get the correct spelling of the names.
++ All detected users are available in `Geogramint/cache_telegram/users.json` and `Geogramint/cache_telegram/users.csv`, each user has his `id`, `First name`, `Last name`, `Phone number` and `distance` if available. For searches in countries with non-Latin alphabets, it is recommended to check the `json` or `csv` output in UTF-8 to get the correct spelling of the names.
++ All detected groups are available in `Geogramint/cache_telegram/groups.json` and `Geogramint/cache_telegram/groups.csv`, each group has his `id`, `name` and `distance` if available. For searches in countries with non-Latin alphabets, it is recommended to check the `json` or `csv` output in UTF-8 to get the correct spelling of the names.
 + All profile pictures of users and groups are available in `Geogramint/cache_telegram/users/` and `Geogramint/cache_telegram/groups/`. They are named by the `id` of their corresponding user or group.
 
 <p align="center"> 
-<img src="https://user-images.githubusercontent.com/52386954/181855661-84d2f955-578a-4ae4-a974-71f86830efbf.png">
+<img src="https://user-images.githubusercontent.com/52386954/212497918-83d2b8b6-f4c7-42bf-a810-9696e053e887.png">
 </p>
 
+<a name="report" />
+
+## PDF Reports
+
+Since v1.2, Geogramint allows to export the results as a pdf report :
+
+![Annotation 2023-01-14 220220](https://user-images.githubusercontent.com/52386954/212497491-8976103f-9bb5-475a-95d7-7711959cef41.png)
+
+By clicking the `Export PDF` button, a file selector will pop-up and allows you to choose the location and name of the pdf.
+
+In the pdf report, you will find all the data acquired by Geogramint. Depending on your settings, users whose location is >3000m will be displayed or not.
+
+<p align="center"> 
+<img src="https://user-images.githubusercontent.com/52386954/212497851-608973e4-e731-49fc-9c2b-590be6916502.png">
+</p>
