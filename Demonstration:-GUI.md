@@ -29,7 +29,7 @@ To use Geogramint, you will need to obtain the API hash and API id linked to you
 </p>
 
 Log in using the phone number linked to your account, then go to `API development tools`. Once you configured your "App", you will have access to the `api_id` and `api_hash`.
-![image](https://user-images.githubusercontent.com/52386954/212498045-ab6ea67c-ea62-4adb-ac7b-ac8a40504822.png)
+
 
 <p align="center"> 
 <img src="https://user-images.githubusercontent.com/52386954/181845373-0a817ac0-8f45-40d6-9852-c7b793b169f3.png" width=500> <img src="https://user-images.githubusercontent.com/52386954/181845853-f514ed67-964e-4bca-8001-3831a737d8c4.png" width=500>
