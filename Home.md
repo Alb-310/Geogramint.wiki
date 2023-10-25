@@ -55,3 +55,4 @@ Geogramint does not use any kind of hacking or magic to get all this information
 
 🇬🇧 https://www.osintme.com/index.php/2022/10/18/the-osint-me-ultimate-guide-to-telegram-osint-and-privacy/
 
+🇬🇧 https://medium.com/@ibederov_en/military-intelligence-using-osint-methods-4aae1df2d812
