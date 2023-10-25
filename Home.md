@@ -41,6 +41,10 @@ Geogramint does not use any kind of hacking or magic to get all this information
 
 🇬🇧 https://projetfox.com/en/2022/08/geogramint-an-osint-geolocalization-tool-for-telegram/
 
+🇫🇷 https://projetfox.com/2023/07/osint-presence-militaire-russe-en-bielorussie/
+
+🇬🇧 https://projetfox.com/en/2023/07/osint-russian-military-presence-in-belarus/
+
 🇬🇧 https://sector035.nl/articles/2022-34
 
 🇬🇧 https://espysys.com/blog/geogramint/
