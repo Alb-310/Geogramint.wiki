@@ -52,12 +52,12 @@ Or, download the github repository as a ZIP file and unzip it
 <img src="https://user-images.githubusercontent.com/52386954/180662768-90ccb6c4-69b1-490c-9367-19fa30dce417.png">
 </p>
 
-Open a terminal (Git Bash, CMD, Windows PowerShell,...) in the repository and make sure you have the right version of python (3.8 or 3.9)
+Open a terminal (Git Bash, CMD, Windows PowerShell,...) in the repository and make sure you have the right version of python (3.9, 3.10 or 3.11)
 <p align="center"> 
-<img src="https://user-images.githubusercontent.com/52386954/180662862-3b73a00d-13e6-4dbf-a592-51834bc896fe.png">
+<img src="https://github.com/user-attachments/assets/05f35ee1-bccd-44a4-b9b4-20c257f27e59">
 </p>
 
-If python is not installed on your computer or your version is too old or too new, download [python 3.8 or 3.9](https://www.python.org/downloads/release/python-3913/)
+If python is not installed on your computer or your version is too old or too new, download [python 3.9, 3.10 or 3.11](https://www.python.org/downloads/release/python-3112/)
 
 Now download all dependencies with `pip install -r requirements.txt` or `pip3 install -r requirements.txt` (depending on your installation)
 
@@ -79,8 +79,9 @@ Or, download the github repository as a ZIP file and unzip it
 
 Make sure you have the right version of python (3.9, 3.10 or 3.11)
 
-![image](https://github.com/user-attachments/assets/05f35ee1-bccd-44a4-b9b4-20c257f27e59)
-
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/05f35ee1-bccd-44a4-b9b4-20c257f27e59">
+</p>
 
 If python is not installed on your computer or your version is too old or too new, download [python 3.9, 3.10 or 3.11](https://www.python.org/downloads/release/python-3112/)
 
